@@ -2769,6 +2769,11 @@
                 "type": "string"
         },
         {
+                "name": "KEY_CBT_SESSION_IDLE_TIMEOUT",
+                "value": "SessionIdleTimeout",
+                "type": "string"
+        },
+        {
                 "blockcomment": "Backup shipping property keys"
         },
         {

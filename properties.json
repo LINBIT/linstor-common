@@ -1355,6 +1355,17 @@
             "type": "long",
             "info": "The next ID to try for auto-snapshots"
         },
+        "cbt_session_idle_timeout":
+        {
+            "key": [
+                "NAMESPC_CBT",
+                "KEY_CBT_SESSION_IDLE_TIMEOUT"
+            ],
+            "type": "regex",
+            "value": "0|(?=[0-9])([0-9]{1,9}d)?([0-9]{1,9}h)?([0-9]{1,9}m)?([0-9]{1,9}s)?",
+            "info": "Finishes a CBT session automatically after this time without activity (no session request and none of its devices open): numbers with the units d, h, m and s, like '90s', '40m' or '1h30m'. '0' disables the timeout.",
+            "default": "30m"
+        },
         "backup_shipping_timeout":
         {
             "key": [
@@ -1737,6 +1748,7 @@
             "auto_snapshot_run_every",
             "auto_snapshot_keep",
             "auto_snapshot_next_id",
+            "cbt_session_idle_timeout",
             "ebs_volume_type",
             "drbd_options_force_initial_sync",
             "max_oversubscription_ratio",
@@ -1949,6 +1961,7 @@
             "auto_snapshot_run_every",
             "auto_snapshot_keep",
             "auto_snapshot_next_id",
+            "cbt_session_idle_timeout",
             "preferred_nic",
             "outside_nic",
             "clone_use_zfs_clone",
