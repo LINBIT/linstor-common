@@ -2309,6 +2309,11 @@
                 "type": "string"
         },
         {
+                "name": "KEY_DRBD_EXACT_SIZE_DEFAULT",
+                "value": "ExactSizeDefault",
+                "type": "string"
+        },
+        {
                 "name": "KEY_LINSTOR_DRBD_INITIAL_UPTODATE_ON",
                 "value": "InitialUptoDateOn",
                 "type": "string"

@@ -955,6 +955,15 @@
             "info": "Adds a 'size' property into the .res file containing the exact size defined in the volume-definition",
             "type": "boolean_true_false"
         },
+        "drbd_exact_size_default": {
+            "internal": false,
+            "key": [
+                "NAMESPC_DRBD_OPTIONS",
+                "KEY_DRBD_EXACT_SIZE_DEFAULT"
+            ],
+            "info": "Whether new volume definitions get the exact DRBD size of 'DrbdOptions/ExactSize', and whether existing volume definitions get it when they are grown beyond their current size. Only evaluated when a volume definition is created or grown. Default: True",
+            "type": "boolean_true_false"
+        },
         "linstor_drbd_initial_uptodate_on": {
             "internal": false,
             "key": [
@@ -1639,6 +1648,7 @@
             "spec_stlt_auto_port_range",
             "peer_slots_new_resource",
             "bitmap_block_size_new_resource",
+            "drbd_exact_size_default",
             "dm_stats",
             "rest_disable_http_metrics",
             "rest_auto_https",
@@ -1894,6 +1904,7 @@
             "storage_pool_drbd_meta_name",
             "peer_slots_new_resource",
             "bitmap_block_size_new_resource",
+            "drbd_exact_size_default",
             "proxy_compression_type",
             "auto_evict_min_replica_count",
             "fs_type",
